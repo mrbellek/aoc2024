@@ -1,2 +1,4 @@
 /.idea
+/nbproject
+/.phpunit.result.cache
 /vendor

@@ -33,7 +33,7 @@ class DayRunner
         private readonly GlobHelper $globHelper,
         private readonly Logger     $logger,
         private readonly string     $campaign = 'aoc',
-        array                       $argv
+        array                       $argv = [],
     )
     {
         $this->home = (string)getcwd();
